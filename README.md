@@ -10,6 +10,7 @@
 - 🖼️ 导出为图片功能
 - 📋 生成包含观看记录的提示文本
 - 🎨 响应式设计，适配不同设备
+<img width="1872" height="926" alt="image" src="https://github.com/user-attachments/assets/37a5aead-91a2-4d69-9e31-13f22ee2af4d" />
 
 ## 技术栈
 
